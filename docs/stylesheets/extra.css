@@ -1,0 +1,30 @@
+:root {
+  --md-text-font: "Roboto", "Inter", system-ui, sans-serif;
+}
+
+/* Slightly wider content for math-heavy pages */
+.md-grid {
+  max-width: 64rem;
+}
+
+/* Make displayed math scroll horizontally on small screens instead of overflowing */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+/* Notation / cheat-sheet tables */
+.md-typeset table:not([class]) th {
+  background-color: var(--md-default-fg-color--lightest);
+}
+
+/* Key-takeaway callout helper */
+.md-typeset .admonition.tldr,
+.md-typeset details.tldr {
+  border-color: #7e57c2;
+}
+.md-typeset .tldr > .admonition-title,
+.md-typeset .tldr > summary {
+  background-color: rgba(126, 87, 194, 0.1);
+}

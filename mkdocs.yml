@@ -1,0 +1,118 @@
+site_name: On-Policy Knowledge Distillation in TRL
+site_description: >-
+  A detailed lecture series on the on-policy knowledge distillation algorithms
+  supported by Hugging Face TRL, starting from deep learning foundations.
+site_author: Dung Vo Pham Tuan
+site_url: https://tuandung222.github.io/trl-distillation-lectures/
+
+repo_url: https://github.com/tuandung222/trl-distillation-lectures
+repo_name: trl-distillation-lectures
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tilde
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - "Part 0 · DL Foundations":
+      - foundations/00-overview.md
+      - foundations/01-neural-nets-and-lms.md
+      - foundations/02-logits-softmax-temperature.md
+      - foundations/03-cross-entropy-kl-jsd.md
+      - foundations/04-autoregressive-exposure-bias.md
+      - foundations/05-mle-and-sft.md
+      - foundations/06-rl-policy-gradient-grpo.md
+      - foundations/07-knowledge-distillation-basics.md
+  - "Part 1 · On-Policy Theory":
+      - on-policy/01-off-vs-on-policy.md
+      - on-policy/02-distribution-mismatch.md
+      - on-policy/03-generalized-kd-and-jsd.md
+  - "Part 2 · Algorithms":
+      - algorithms/00-overview.md
+      - algorithms/01-gkd.md
+      - algorithms/02-distillation.md
+      - algorithms/03-gold.md
+      - algorithms/04-minillm.md
+      - algorithms/05-sdft.md
+      - algorithms/06-sdpo.md
+      - algorithms/07-ssd.md
+  - "Part 3 · Practice":
+      - practice/01-comparison-and-choosing.md
+      - practice/02-code-examples.md
+      - practice/03-references.md
