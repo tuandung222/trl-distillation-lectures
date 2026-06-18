@@ -6,7 +6,7 @@ Given a dataset \(\mathcal{D} = \{(x^{(n)}, y^{(n)})\}\) of prompt–completion 
 parameters that make the data most probable:
 
 $$
-\theta^\* = \arg\max_\theta \sum_{n} \log \pi_\theta\!\big(y^{(n)} \mid x^{(n)}\big)
+\theta^* = \arg\max_\theta \sum_{n} \log \pi_\theta\!\big(y^{(n)} \mid x^{(n)}\big)
 = \arg\max_\theta \sum_n \sum_t \log \pi_\theta\!\big(y^{(n)}_t \mid y^{(n)}_{<t}, x^{(n)}\big).
 $$
 

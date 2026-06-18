@@ -7,7 +7,7 @@ the student to match the teacher's **soft** output distribution rather than only
 labels. The original loss combines a distillation term with the usual supervised term:
 
 $$
-\mathcal{L}_{\text{KD}} = (1-\alpha)\,\underbrace{H(y^\*, \pi_\theta)}_{\text{hard-label CE}}
+\mathcal{L}_{\text{KD}} = (1-\alpha)\,\underbrace{H(y^*, \pi_\theta)}_{\text{hard-label CE}}
 \;+\; \alpha\,\tau^2\,\underbrace{D_{\mathrm{KL}}\!\big(\pi_T^{(\tau)} \,\|\, \pi_\theta^{(\tau)}\big)}_{\text{soft-label match (forward KL)}},
 $$
 

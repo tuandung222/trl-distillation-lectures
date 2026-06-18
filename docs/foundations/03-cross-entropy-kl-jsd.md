@@ -17,8 +17,8 @@ $$
 H(p, q) = -\sum_{i} p_i \log q_i .
 $$
 
-If \(p\) is a **one-hot** label (all mass on the correct token \(y^\*\)), then
-\(H(p,q) = -\log q_{y^\*}\) — the familiar **negative log-likelihood** used to train LMs by
+If \(p\) is a **one-hot** label (all mass on the correct token \(y^*\)), then
+\(H(p,q) = -\log q_{y^*}\) — the familiar **negative log-likelihood** used to train LMs by
 next-token prediction.
 
 ## Kullback–Leibler (KL) divergence
